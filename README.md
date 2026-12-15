@@ -12,7 +12,7 @@ You can install the development version of R.Annotation from [GitHub](https://gi
 
 ``` r
 # install.packages("pak")
-pak::pak("komorowskilab/Host-gene-signatures-of-Interferon-mediated-viral-control-")
+pak::pak("TimoSchoon2001/R.Annotation")
 ```
 
 ## Install instructions
@@ -20,7 +20,7 @@ pak::pak("komorowskilab/Host-gene-signatures-of-Interferon-mediated-viral-contro
 ``` r
 install.packages(c("remotes", "BiocManager"))
 BiocManager::install(c("decoupleR", "OmnipathR"))
-remotes::install_github("<your-username>/R.Annotation")
+remotes::install_github("TimoSchoon2001/R.Annotation")
 ```
 
 ## Example
