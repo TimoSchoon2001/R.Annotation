@@ -1,0 +1,24 @@
+Package: R.Annotation
+Type: Package
+Title: Pathway and Transcription Factor Annotation of R.ROSETTA Rules
+Version: 0.1.0
+Authors@R: person("Timo", "Schoon", email = "timo@formabb.nl", role = c("aut", "cre"))
+Description: Downstream annotation of rule files extracted from R.ROSETTA:
+    pathway enrichment of pattern groups, transcription factor activity and
+    comparison of transcription factor expression between outcome groups.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports:
+    data.table,
+    ggplot2,
+    grDevices,
+    scales,
+    stats,
+    utils
+Suggests:
+    decoupleR,
+    OmnipathR
+URL: https://github.com/<your-username>/R.Annotation
+BugReports: https://github.com/<your-username>/R.Annotation/issues
+Config/roxygen2/version: 8.1.2
