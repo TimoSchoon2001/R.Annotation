@@ -1,3 +1,13 @@
+# RStudio / R session files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.httr-oauth
+
+# macOS
 .DS_Store
+
+# OmnipathR cache and logs
 omnipathr-log/
-.Rproj.user
+
